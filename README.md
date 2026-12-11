@@ -63,6 +63,7 @@ My main interests are **C/C++, Python, systems programming, security, and applie
 
 - **GitHub:** [@IronNerd10](https://github.com/IronNerd10)
 - **LinkedIn:** [Sharif Md. Arefin](https://www.linkedin.com/in/sharif-md-arefin-990b58373/)
+- **Email:** [Sharif Md. Arefin](sharifmashanto@gmail.com)
 
 ---
 
